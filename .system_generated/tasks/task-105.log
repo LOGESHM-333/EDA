@@ -1,0 +1,50 @@
+Collecting polars==1.6.0 (from -r src\requirements.txt (line 1))
+  Downloading polars-1.6.0-cp38-abi3-win_amd64.whl.metadata (14 kB)
+Collecting numpy==1.26.4 (from -r src\requirements.txt (line 2))
+  Using cached numpy-1.26.4.tar.gz (15.8 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Preparing metadata (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [21 lines of output]
+  + C:\Users\Hxtreme\.gemini\antigravity\brain\fd08dcaf-4e65-45f0-ab6a-c5faae15866e\venv\Scripts\python.exe C:\Users\Hxtreme\AppData\Local\Temp\pip-install-u9uy1w5i\numpy_052754368918423891fc808e0003c9e6\vendored-meson\meson\meson.py setup C:\Users\Hxtreme\AppData\Local\Temp\pip-install-u9uy1w5i\numpy_052754368918423891fc808e0003c9e6 C:\Users\Hxtreme\AppData\Local\Temp\pip-install-u9uy1w5i\numpy_052754368918423891fc808e0003c9e6\.mesonpy-4gnfwthx -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md --native-file=C:\Users\Hxtreme\AppData\Local\Temp\pip-install-u9uy1w5i\numpy_052754368918423891fc808e0003c9e6\.mesonpy-4gnfwthx\meson-python-native-file.ini
+  The Meson build system
+  Version: 1.2.99
+  Source dir: C:\Users\Hxtreme\AppData\Local\Temp\pip-install-u9uy1w5i\numpy_052754368918423891fc808e0003c9e6
+  Build dir: C:\Users\Hxtreme\AppData\Local\Temp\pip-install-u9uy1w5i\numpy_052754368918423891fc808e0003c9e6\.mesonpy-4gnfwthx
+  Build type: native build
+  Project name: NumPy
+  Project version: 1.26.4
+  WARNING: Failed to activate VS environment: Could not find C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe
+  
+  ..\meson.build:1:0: ERROR: Unknown compiler(s): [['icl'], ['cl'], ['cc'], ['gcc'], ['clang'], ['clang-cl'], ['pgcc']]
+  The following exception(s) were encountered:
+  Running `icl ""` gave "[WinError 2] The system cannot find the file specified"
+  Running `cl /?` gave "[WinError 2] The system cannot find the file specified"
+  Running `cc --version` gave "[WinError 2] The system cannot find the file specified"
+  Running `gcc --version` gave "[WinError 2] The system cannot find the file specified"
+  Running `clang --version` gave "[WinError 2] The system cannot find the file specified"
+  Running `clang-cl /?` gave "[WinError 2] The system cannot find the file specified"
+  Running `pgcc --version` gave "[WinError 2] The system cannot find the file specified"
+  
+  A full log can be found at C:\Users\Hxtreme\AppData\Local\Temp\pip-install-u9uy1w5i\numpy_052754368918423891fc808e0003c9e6\.mesonpy-4gnfwthx\meson-logs\meson-log.txt
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+Encountered error while generating package metadata.
+
+numpy
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.

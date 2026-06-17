@@ -1,0 +1,43 @@
+Collecting pandas==2.2.2 (from -r src\requirements.txt (line 1))
+  Downloading pandas-2.2.2.tar.gz (4.4 MB)
+     ---------------------------------------- 4.4/4.4 MB 4.9 MB/s  0:00:01
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Preparing metadata (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [12 lines of output]
+  + meson setup C:\Users\Hxtreme\AppData\Local\Temp\pip-install-50k_sqtm\pandas_3089977b329e404d8f34a85cdba151e3 C:\Users\Hxtreme\AppData\Local\Temp\pip-install-50k_sqtm\pandas_3089977b329e404d8f34a85cdba151e3\.mesonpy-uj9oe4zt\build -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md --vsenv --native-file=C:\Users\Hxtreme\AppData\Local\Temp\pip-install-50k_sqtm\pandas_3089977b329e404d8f34a85cdba151e3\.mesonpy-uj9oe4zt\build\meson-python-native-file.ini
+  The Meson build system
+  Version: 1.2.1
+  Source dir: C:\Users\Hxtreme\AppData\Local\Temp\pip-install-50k_sqtm\pandas_3089977b329e404d8f34a85cdba151e3
+  Build dir: C:\Users\Hxtreme\AppData\Local\Temp\pip-install-50k_sqtm\pandas_3089977b329e404d8f34a85cdba151e3\.mesonpy-uj9oe4zt\build
+  Build type: native build
+  Project name: pandas
+  Project version: 2.2.2
+  
+  ..\..\meson.build:2:0: ERROR: Could not find C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe
+  
+  A full log can be found at C:\Users\Hxtreme\AppData\Local\Temp\pip-install-50k_sqtm\pandas_3089977b329e404d8f34a85cdba151e3\.mesonpy-uj9oe4zt\build\meson-logs\meson-log.txt
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 26.1.1 -> 26.1.2
+[notice] To update, run: C:\Users\Hxtreme\.gemini\antigravity\brain\fd08dcaf-4e65-45f0-ab6a-c5faae15866e\venv\Scripts\python.exe -m pip install --upgrade pip
+error: metadata-generation-failed
+
+Encountered error while generating package metadata.
+
+pandas
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.

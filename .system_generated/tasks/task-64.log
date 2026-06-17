@@ -1,0 +1,79 @@
+WARNING: Cache entry deserialization failed, entry ignored
+Collecting pandas==2.1.4 (from -r src\requirements.txt (line 1))
+  Downloading pandas-2.1.4.tar.gz (4.3 MB)
+     ---------------------------------------- 4.3/4.3 MB 1.6 MB/s  0:00:02
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  installing build dependencies for pandas did not run successfully.
+  exit code: 1
+  
+  [63 lines of output]
+  Ignoring oldest-supported-numpy: markers 'python_version < "3.12"' don't match your environment
+  WARNING: Cache entry deserialization failed, entry ignored
+  Collecting meson-python==0.13.1
+    Using cached meson_python-0.13.1-py3-none-any.whl.metadata (4.1 kB)
+  WARNING: Cache entry deserialization failed, entry ignored
+  Collecting meson==1.2.1
+    Using cached meson-1.2.1-py3-none-any.whl.metadata (1.7 kB)
+  WARNING: Cache entry deserialization failed, entry ignored
+  Collecting wheel
+    Using cached wheel-0.47.0-py3-none-any.whl.metadata (2.3 kB)
+  WARNING: Cache entry deserialization failed, entry ignored
+  Collecting Cython<3,>=0.29.33
+    Downloading Cython-0.29.37-py2.py3-none-any.whl.metadata (3.1 kB)
+  WARNING: Cache entry deserialization failed, entry ignored
+  Collecting numpy<2,>=1.26.0
+    Downloading numpy-1.26.4.tar.gz (15.8 MB)
+       ---------------------------------------- 15.8/15.8 MB 4.2 MB/s  0:00:03
+    Installing build dependencies: started
+    Installing build dependencies: finished with status 'done'
+    Getting requirements to build wheel: started
+    Getting requirements to build wheel: finished with status 'done'
+    Installing backend dependencies: started
+    Installing backend dependencies: finished with status 'done'
+    Preparing metadata (pyproject.toml): started
+    Preparing metadata (pyproject.toml): finished with status 'error'
+    error: subprocess-exited-with-error
+  
+    Preparing metadata (pyproject.toml) did not run successfully.
+    exit code: 1
+  
+    [21 lines of output]
+    + C:\Users\Hxtreme\.gemini\antigravity\brain\fd08dcaf-4e65-45f0-ab6a-c5faae15866e\venv\Scripts\python.exe C:\Users\Hxtreme\AppData\Local\Temp\pip-install-3rtci8v8\numpy_623cd32b798141a8917a01a1aae13d1b\vendored-meson\meson\meson.py setup C:\Users\Hxtreme\AppData\Local\Temp\pip-install-3rtci8v8\numpy_623cd32b798141a8917a01a1aae13d1b C:\Users\Hxtreme\AppData\Local\Temp\pip-install-3rtci8v8\numpy_623cd32b798141a8917a01a1aae13d1b\.mesonpy-6p1b6cz3 -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md --native-file=C:\Users\Hxtreme\AppData\Local\Temp\pip-install-3rtci8v8\numpy_623cd32b798141a8917a01a1aae13d1b\.mesonpy-6p1b6cz3\meson-python-native-file.ini
+    The Meson build system
+    Version: 1.2.99
+    Source dir: C:\Users\Hxtreme\AppData\Local\Temp\pip-install-3rtci8v8\numpy_623cd32b798141a8917a01a1aae13d1b
+    Build dir: C:\Users\Hxtreme\AppData\Local\Temp\pip-install-3rtci8v8\numpy_623cd32b798141a8917a01a1aae13d1b\.mesonpy-6p1b6cz3
+    Build type: native build
+    Project name: NumPy
+    Project version: 1.26.4
+    WARNING: Failed to activate VS environment: Could not find C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe
+  
+    ..\meson.build:1:0: ERROR: Unknown compiler(s): [['icl'], ['cl'], ['cc'], ['gcc'], ['clang'], ['clang-cl'], ['pgcc']]
+    The following exception(s) were encountered:
+    Running `icl ""` gave "[WinError 2] The system cannot find the file specified"
+    Running `cl /?` gave "[WinError 2] The system cannot find the file specified"
+    Running `cc --version` gave "[WinError 2] The system cannot find the file specified"
+    Running `gcc --version` gave "[WinError 2] The system cannot find the file specified"
+    Running `clang --version` gave "[WinError 2] The system cannot find the file specified"
+    Running `clang-cl /?` gave "[WinError 2] The system cannot find the file specified"
+    Running `pgcc --version` gave "[WinError 2] The system cannot find the file specified"
+  
+    A full log can be found at C:\Users\Hxtreme\AppData\Local\Temp\pip-install-3rtci8v8\numpy_623cd32b798141a8917a01a1aae13d1b\.mesonpy-6p1b6cz3\meson-logs\meson-log.txt
+    [end of output]
+  
+    note: This error originates from a subprocess, and is likely not a problem with pip.
+  error: metadata-generation-failed
+  
+  Encountered error while generating package metadata.
+  
+  numpy
+  
+  note: This is an issue with the package mentioned above, not pip.
+  hint: See above for details.
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'pandas' when installing build dependencies for pandas
